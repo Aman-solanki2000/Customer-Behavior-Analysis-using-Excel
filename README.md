@@ -55,3 +55,8 @@ The main objective is to use data analysis techniques to convert raw customer da
 **Aman Solanki**
 
 Aspiring Data Analyst | Python | SQL | Excel | Power BI | Machine Learning
+
+
+## 📊 Dashboard Preview
+
+![Customer Behavior Dashboard](customer-behavior-dashboard.png)
